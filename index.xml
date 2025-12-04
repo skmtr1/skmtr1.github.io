@@ -5,12 +5,20 @@
     <link>https://skmtr1.github.io/</link>
       <atom:link href="https://skmtr1.github.io/index.xml" rel="self" type="application/rss+xml" />
     <description>Saurabh Kumar</description>
-    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Thu, 19 Jun 2025 00:00:00 +0000</lastBuildDate>
+    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Thu, 11 Sep 2025 00:00:00 +0000</lastBuildDate>
     <image>
       <url>https://skmtr1.github.io/media/icon_hu0b7a4cb9992c9ac0e91bd28ffd38dd00_9727_512x512_fill_lanczos_center_3.png</url>
       <title>Saurabh Kumar</title>
       <link>https://skmtr1.github.io/</link>
     </image>
+    
+    <item>
+      <title>IoT - FedMalDetect: Federated Learning Based Malware Detection for IoT Edge Devices</title>
+      <link>https://skmtr1.github.io/publication/iot-fedmaldetect/</link>
+      <pubDate>Thu, 11 Sep 2025 00:00:00 +0000</pubDate>
+      <guid>https://skmtr1.github.io/publication/iot-fedmaldetect/</guid>
+      <description></description>
+    </item>
     
     <item>
       <title>GLAMP: Generative Learning for Adversarially-Robust Malware Prediction</title>
@@ -178,7 +186,8 @@
 
 
 
-&lt;strong&gt;June, 2025:&lt;/strong&gt; One paper titled &amp;ldquo;GLAMP: Generative Learning for Adversarially-Robust Malware Prediction&amp;rdquo; is accepted at IEEE Transactions on Emerging Topics in Computing (TETC) &lt;strong&gt;[Q1]&lt;/strong&gt;.
+&lt;strong&gt;July, 2025:&lt;/strong&gt; One paper titled &amp;ldquo;IoT - FedMalDetect: Federated Learning based Malware Detection for IoT Edge Devices&amp;rdquo; is accepted at &lt;a href=&#34;https://cns2025.ieee-cns.org/&#34;&gt;IEEE CNS 2025&lt;/a&gt;.
+&lt;br/&gt;&lt;strong&gt;June, 2025:&lt;/strong&gt; One paper titled &amp;ldquo;GLAMP: Generative Learning for Adversarially-Robust Malware Prediction&amp;rdquo; is accepted at IEEE Transactions on Emerging Topics in Computing (TETC) &lt;strong&gt;[Q1]&lt;/strong&gt;.
 &lt;br/&gt;&lt;strong&gt;Jan, 2025:&lt;/strong&gt; One paper titled &amp;ldquo;Reinforcement-Learning Based Covert Social Influence Operations&amp;rdquo; is accepted at &lt;a href=&#34;https://www2025.thewebconf.org/&#34;&gt;The Web Confrence (WWW) 2025&lt;/a&gt;.
 &lt;br/&gt;&lt;strong&gt;Jan, 2025:&lt;/strong&gt; One paper titled &amp;ldquo;SCRUBD: Smart Contracts Reentrancy and Unhandled Exceptions Vulnerability Dataset&amp;rdquo; is accepted at &lt;a href=&#34;https://2025.msrconf.org/track/msr-2025-data-and-tool-showcase-track&#34;&gt;MSR 2025&lt;/a&gt; under Data and Tool Showcase Track.
 &lt;br/&gt;&lt;strong&gt;July, 2024:&lt;/strong&gt; Joined IIT Hyderabad.
